@@ -1,0 +1,19 @@
+{
+  "name": "aube-vite-peer-variant-repro",
+  "private": true,
+  "packageManager": "aube@1.7.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "inspect": "node packages/z-app/inspect-links.cjs"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  },
+  "aube": {
+    "allowBuilds": {
+      "esbuild": "set this to true or false"
+    }
+  }
+}

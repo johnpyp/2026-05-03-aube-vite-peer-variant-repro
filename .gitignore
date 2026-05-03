@@ -1,0 +1,5 @@
+node_modules/
+aube-lock.yaml
+bun.lock
+pnpm-lock.yaml
+pnpm-workspace.yaml
